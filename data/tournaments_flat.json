@@ -4,7 +4,7 @@
     2025,
     2026
   ],
-  "generatedAt": "2026-12-21T14:48:08.189837+00:00",
+  "generatedAt": "2026-12-22T00:18:43.738769+00:00",
   "count": 128,
   "note": "Turnieje ATP Tour i Challenger są zapisane po wzbogaceniu o oryginalne zakresy dat z ATP, np. tournamentStartDate/tournamentEndDate. Jeśli ATP nie zwróciło kalendarza historycznego, część turniejów mogła zostać utworzona jako archive fallback.",
   "tournaments": [
