@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:37:41.094249+00:00",
+  "generatedAt": "2026-12-24T22:40:48.288502+00:00",
   "note": "Historia jest budowana z meczów zapisanych w tym repo. Zakres: od 1 stycznia poprzedniego roku, np. cały 2025 i 2026. Rankingi są z tygodnia meczu, jeśli udało się je pobrać.",
   "historyStartDate": "2025-01-01",
   "player": {
@@ -11,8 +11,8 @@
   "count": 2,
   "matches": [
     {
-      "date": "",
-      "dateIso": "",
+      "date": "Wed, 17 June, 2026",
+      "dateIso": "2026-06-17",
       "tournamentId": "500",
       "tournamentYear": "2026",
       "tournamentName": "Terra Wortmann Open",
@@ -24,20 +24,20 @@
       "round": "R16",
       "roundLong": "Round of 16",
       "score": "6-7(5) 7-5 7-6(5)",
-      "matchId": "RES-D8B07132D7",
+      "matchId": "RES-DC48BB73D0",
       "reason": null,
       "playerName": "Learner Tien",
       "opponentName": "Felix Auger-Aliassime",
       "opponentKey": "felixaugeraliassime",
       "result": "L",
-      "playerRank": null,
-      "opponentRank": null,
-      "rankingDate": "",
+      "playerRank": 19,
+      "opponentRank": 4,
+      "rankingDate": "2026-06-15",
       "rankingNote": "historical_week"
     },
     {
-      "date": "",
-      "dateIso": "",
+      "date": "Mon, 15 June, 2026",
+      "dateIso": "2026-06-15",
       "tournamentId": "500",
       "tournamentYear": "2026",
       "tournamentName": "Terra Wortmann Open",
@@ -49,15 +49,15 @@
       "round": "R32",
       "roundLong": "Round of 32",
       "score": "6-2 6-4",
-      "matchId": "RES-BCCB79025A",
+      "matchId": "RES-226A8F7A69",
       "reason": null,
       "playerName": "Learner Tien",
       "opponentName": "Max Schoenhaus",
       "opponentKey": "maxschoenhaus",
       "result": "W",
-      "playerRank": null,
-      "opponentRank": null,
-      "rankingDate": "",
+      "playerRank": 19,
+      "opponentRank": 336,
+      "rankingDate": "2026-06-15",
       "rankingNote": "historical_week"
     }
   ]
