@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:28:00.943689+00:00",
+  "generatedAt": "2026-12-25T22:40:54.488332+00:00",
   "note": "Historia jest budowana z meczów zapisanych w tym repo. Zakres: od 1 stycznia poprzedniego roku, np. cały 2025 i 2026. Rankingi są z tygodnia meczu, jeśli udało się je pobrać.",
   "historyStartDate": "2025-01-01",
   "player": {
@@ -11,8 +11,8 @@
   "count": 1,
   "matches": [
     {
-      "date": "Sat, 13 June, 2026",
-      "dateIso": "2026-06-13",
+      "date": "",
+      "dateIso": "",
       "tournamentId": "500",
       "tournamentYear": "2026",
       "tournamentName": "Terra Wortmann Open",
@@ -24,15 +24,15 @@
       "round": "Q1",
       "roundLong": "1st Round Qualifying",
       "score": "6-4 6-2",
-      "matchId": "RES-6E31DBEE9D",
+      "matchId": "RES-CBAF125A07",
       "reason": null,
       "playerName": "Aziz Dougaz",
       "opponentName": "Raphael Collignon",
       "opponentKey": "raphaelcollignon",
       "result": "L",
-      "playerRank": 657,
-      "opponentRank": 51,
-      "rankingDate": "2026-06-08",
+      "playerRank": null,
+      "opponentRank": null,
+      "rankingDate": "",
       "rankingNote": "historical_week"
     }
   ]
