@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:32:26.871127+00:00",
+  "generatedAt": "2026-12-25T13:28:00.943689+00:00",
   "note": "Historia jest budowana z meczów zapisanych w tym repo. Zakres: od 1 stycznia poprzedniego roku, np. cały 2025 i 2026. Rankingi są z tygodnia meczu, jeśli udało się je pobrać.",
   "historyStartDate": "2025-01-01",
   "player": {
@@ -11,8 +11,8 @@
   "count": 1,
   "matches": [
     {
-      "date": "",
-      "dateIso": "",
+      "date": "Tue, 16 June, 2026",
+      "dateIso": "2026-06-16",
       "tournamentId": "500",
       "tournamentYear": "2026",
       "tournamentName": "Terra Wortmann Open",
@@ -24,15 +24,15 @@
       "round": "R32",
       "roundLong": "Round of 32",
       "score": "6-3 6-2",
-      "matchId": "RES-B464ECECD3",
+      "matchId": "RES-FF7641A921",
       "reason": null,
       "playerName": "Andrey Rublev",
       "opponentName": "Hubert Hurkacz",
       "opponentKey": "huberthurkacz",
       "result": "L",
-      "playerRank": null,
-      "opponentRank": null,
-      "rankingDate": "",
+      "playerRank": 13,
+      "opponentRank": 103,
+      "rankingDate": "2026-06-15",
       "rankingNote": "historical_week"
     }
   ]
