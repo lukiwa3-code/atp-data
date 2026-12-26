@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:28:54.760692+00:00",
+  "generatedAt": "2026-12-26T12:46:10.467605+00:00",
   "note": "Historia jest budowana z meczów zapisanych w tym repo. Zakres: od 1 stycznia poprzedniego roku, np. cały 2025 i 2026. Rankingi są z tygodnia meczu, jeśli udało się je pobrać.",
   "historyStartDate": "2025-01-01",
   "player": {
@@ -11,8 +11,8 @@
   "count": 1,
   "matches": [
     {
-      "date": "Sat, 13 June, 2026",
-      "dateIso": "2026-06-13",
+      "date": "",
+      "dateIso": "",
       "tournamentId": "500",
       "tournamentYear": "2026",
       "tournamentName": "Terra Wortmann Open",
@@ -24,15 +24,15 @@
       "round": "Q1",
       "roundLong": "1st Round Qualifying",
       "score": "7-5 6-2",
-      "matchId": "RES-C01C66B750",
+      "matchId": "RES-4D992CF75D",
       "reason": null,
       "playerName": "Benito Sanchez Martinez",
       "opponentName": "Roberto Bautista Agut",
       "opponentKey": "robertobautistaagut",
       "result": "L",
-      "playerRank": 1113,
-      "opponentRank": 116,
-      "rankingDate": "2026-06-08",
+      "playerRank": null,
+      "opponentRank": null,
+      "rankingDate": "",
       "rankingNote": "historical_week"
     }
   ]
